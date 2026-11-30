@@ -1,6 +1,6 @@
 cask "vectorcraft-cli" do
-  version "0.25.0"
-  sha256 "2863744a56d188fc1fc13967497051ef74441cbe66e93ceb1aff31e1afa8da6b"
+  version "0.25.1"
+  sha256 "64afc7dc95b101957ca21b1447ddc6bf73aa09d00260ac2099dcd818d82ccb0c"
 
   url "https://github.com/storytold/vectorcraft/releases/download/v#{version}/vectorcraft-cli-#{version}-macos-universal.zip"
   name "vectorcraft-cli"
