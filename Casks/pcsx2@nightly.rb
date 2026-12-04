@@ -1,6 +1,6 @@
 cask "pcsx2@nightly" do
-  version "2.9.208"
-  sha256 "e4de0bc7ad8b2762ce2e1a64915e18bf66c5505e9929743f2b099afbf6ed3666"
+  version "2.9.210"
+  sha256 "bac913d9af0b66298543c84b1ea3840965027c65827b6440b137e2eafafaa868"
 
   url "https://github.com/PCSX2/pcsx2/releases/download/v#{version}/pcsx2-v#{version}-macos-Qt.tar.xz"
   name "pcsx2-nightly"
