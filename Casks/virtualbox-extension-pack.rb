@@ -1,6 +1,6 @@
 cask "virtualbox-extension-pack" do
-  version "7.2.22"
-  sha256 "cd5fb32cac59157dc361c90be68ccef1404831aac48ec8377569620afbc9d207"
+  version "7.2.24"
+  sha256 "2af06b09d5d573488f0eaa07d33ba4de074cd3ac9efbd26546f9c7c7039088e6"
 
   url "https://download.virtualbox.org/virtualbox/#{version}/Oracle_VirtualBox_Extension_Pack-#{version}.vbox-extpack"
   name "Oracle VirtualBox Extension Pack"
