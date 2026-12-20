@@ -1,6 +1,6 @@
 cask "designcraft-cli" do
-  version "0.21.1"
-  sha256 "8148a42e293ba9a83351568ad938410b8868495952679648f7018ad5cd245cf3"
+  version "0.23.0"
+  sha256 "c8ebd8a51514d32f5947359c9b7acd9d00832525d7448b7ecedddab7d009cabf"
 
   url "https://github.com/storytold/designcraft/releases/download/v#{version}/designcraft-cli-#{version}-macos-universal.zip"
   name "designcraft-cli"
