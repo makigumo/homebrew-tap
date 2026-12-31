@@ -1,6 +1,6 @@
 cask "shadps4-sdl" do
-  version "0.22.0"
-  sha256 "7d4eeb8182b3177ce888363edce0424beee1353a083efedde0074aea77ba199b"
+  version "0.22.5"
+  sha256 "cf28570ae7c22bf3eb5aedec66b515342f3bdef3b458a1240381b5d8d34ba10a"
 
   url "https://github.com/shadps4-emu/shadPS4/releases/download/v.#{version}/shadps4-macos-sdl-#{version}.zip"
   name "shadps4-sdl"
